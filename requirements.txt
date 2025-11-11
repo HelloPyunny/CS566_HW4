@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-image
+matplotlib
+
+# pip install -r requirements.txt
